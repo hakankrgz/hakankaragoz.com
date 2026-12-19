@@ -1,13 +1,13 @@
 {
-  "name": "Hakan Karagöz | Siber Güvenlik ve BT",
+  "name": "Hakan Karagöz | Teknoloji ve Ürün Geliştirme",
   "short_name": "Hakan Karagöz",
-  "description": "Siber güvenlik, BT altyapısı, adli bilişim projeleri ve teknik raporlar.",
+  "description": "Ürün geliştirme, yazılım, yapay zekâ ve siber güvenlik üzerine projeler ve teknik raporlar.",
   "lang": "tr-TR",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#050b14",
-  "theme_color": "#07111f",
+  "background_color": "#f5f8f6",
+  "theme_color": "#0e3b3a",
   "icons": [
     {
       "src": "/assets/favicon.svg",
