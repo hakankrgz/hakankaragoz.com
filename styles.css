@@ -206,6 +206,7 @@ ol.flow li + li::before {
 .profile-links a:hover { color: var(--on-petrol); text-decoration: underline; text-underline-offset: 5px; }
 
 .site-footer { padding-block: 24px; color: var(--on-petrol-muted); background: var(--petrol-deep); font-size: 0.95rem; }
+.footer-shell { display: flex; flex-wrap: wrap; gap: 8px 40px; justify-content: space-between; }
 
 @media (max-width: 860px) {
   .section { grid-template-columns: 1fr; }
