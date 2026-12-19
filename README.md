@@ -18,6 +18,6 @@ Ardından `http://localhost:4173` adresini açın.
 
 ## Tarayıcı güvenliği
 
-HTML belgeleri, kaynakları aynı alan adıyla sınırlayan bir Content Security Policy (CSP) ve `strict-origin-when-cross-origin` referrer politikası içerir. Inline JavaScript çalıştırılması, `eval`, çerçeve yükleme, form gönderimi ve ağ API çağrıları varsayılan olarak engellenir. Ana sayfanın JSON-LD bloğu ile 404 sayfasının CSS bloğu yalnızca içeriklerine özel SHA-256 hash değerleriyle izinlidir; bu bloklar değişirse CSP hash değerleri de güncellenmelidir.
+HTML belgeleri, kaynakları aynı alan adıyla sınırlayan bir Content Security Policy (CSP) ve `strict-origin-when-cross-origin` referrer politikası içerir. Inline JavaScript çalıştırılması, `eval`, çerçeve yükleme, form gönderimi ve başka alan adlarına ağ çağrıları varsayılan olarak engellenir. Tek istisna, Cloudflare Web Analytics sayacıdır: betiği `static.cloudflareinsights.com` adresinden yüklenir, ölçümler sitenin kendi `/cdn-cgi/rum` adresine gönderilir. Ana sayfanın JSON-LD bloğu ile 404 sayfasının CSS bloğu yalnızca içeriklerine özel SHA-256 hash değerleriyle izinlidir; bu bloklar değişirse CSP hash değerleri de güncellenmelidir.
 
 GitHub Pages üzerinde CSP HTML meta etiketiyle uygulanır. `frame-ancestors`, HSTS, `X-Content-Type-Options` ve `Permissions-Policy` HTTP yanıt başlığı gerektirir; meta etiketleri bunların yerine geçmez. Bu korumalar için özel yanıt başlıklarını destekleyen hosting/CDN yapılandırması gerekir.
