@@ -1,0 +1,6 @@
+:root { font-family: "Avenir Next", Avenir, "Segoe UI", system-ui, sans-serif; }
+body { display:grid; min-height:100vh; margin:0; place-items:center; color:#f3f6f2; background:#0e3b3a; }
+main { padding:24px; max-width:32em; }
+p { color:#b9cfca; line-height:1.6; }
+h1 { margin:0; font-size:clamp(2rem,7vw,3.2rem); line-height:1.15; letter-spacing:-.02em; }
+a { display:inline-block; margin-top:16px; padding:13px 22px; color:#0e2f2e; background:#f2a93b; border-radius:6px; text-decoration:none; font-weight:600; }
