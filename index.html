@@ -173,30 +173,95 @@
         <h2>Projeler</h2>
         <div class="projects">
           <article class="project">
-            <h3>ForenSync</h3>
-            <p>
-              Yetkili uzak sistemlerden disk ve bellek verisi alan, verinin bütünlüğünü doğrulayan ve inceleme
-              raporu hazırlayan masaüstü uygulaması.
+            <header class="project-head">
+              <h3>IMAJER</h3>
+              <p class="status">Sürüm 0.6.8, laboratuvar aşamasında</p>
+            </header>
+            <p class="project-lead">
+              Linux ve Windows sistemlerinden disk ve bellek verisini, hedefte kopya dosyası bırakmadan alan
+              adli bilişim aracı. Alınan verinin sonradan değişip değişmediği denetlenebiliyor.
             </p>
+            <ol class="flow" aria-label="IMAJER nasıl çalışıyor">
+              <li><b>Bağlan</b> Yerel, SSH ya da WinRM</li>
+              <li><b>Aktar</b> 8 MiB’lık parçalar</li>
+              <li><b>Doğrula</b> Her parçaya SHA‑256</li>
+              <li><b>İmzala</b> Kanıt dizini ve rapor</li>
+            </ol>
+            <ul class="features">
+              <li>macOS ve Windows için masaüstü arayüzü</li>
+              <li>Yarıda kalan disk aktarımına kaldığı yerden devam etme</li>
+              <li>JSON ve PDF raporu, zaman çizelgesi</li>
+              <li>Apache 2.0 lisansıyla açık kaynak</li>
+            </ul>
+            <dl>
+              <div><dt>Alan</dt><dd>Adli bilişim</dd></div>
+              <div><dt>Çalışma</dt><dd>Bireysel proje</dd></div>
+              <div><dt>Teknoloji</dt><dd>Go, JavaScript</dd></div>
+            </dl>
+            <p class="project-links">
+              <a class="more" href="https://github.com/hakankrgz/imajer" target="_blank" rel="noopener noreferrer" aria-label="IMAJER projesini GitHub’da incele">GitHub’da incele</a>
+              <a class="more" href="https://github.com/hakankrgz/imajer/releases" target="_blank" rel="noopener noreferrer" aria-label="IMAJER sürümlerini gör">Sürümleri gör</a>
+            </p>
+          </article>
+
+          <article class="project">
+            <header class="project-head">
+              <h3>Kampüs</h3>
+              <p class="status">Geliştirme aşamasında</p>
+            </header>
+            <p class="project-lead">
+              Üniversite öğrencilerinin günlük ihtiyaçlarını tek yerde toplayacak mobil uygulama. Kayıt yalnızca
+              üniversite e-postasıyla yapılacak, böylece topluluk öğrencilerle sınırlı kalacak.
+            </p>
+            <ul class="flow flow-modules" aria-label="Kampüs uygulamasının bölümleri">
+              <li><b>Ders notları</b> Not paylaşımı</li>
+              <li><b>Bana Yer Bul</b> Boş masa ve sınıf</li>
+              <li><b>Pazar yeri</b> Öğrenciler arası ilan</li>
+              <li><b>Sınıf kanalları</b> Ders sohbetleri</li>
+              <li><b>İtiraflar</b> Anonim paylaşım</li>
+            </ul>
+            <ul class="features">
+              <li>Kayıt ekranları ve uygulama iskeleti kuruldu</li>
+              <li>Bütün bölümlerin veri tabanı tasarlandı</li>
+              <li>Türkçe ve İngilizce dil desteği</li>
+              <li>Sırada bölümlerin ekranları var</li>
+            </ul>
+            <dl>
+              <div><dt>Alan</dt><dd>Mobil ürün</dd></div>
+              <div><dt>Çalışma</dt><dd>Bireysel proje</dd></div>
+              <div><dt>Teknoloji</dt><dd>Flutter, Supabase</dd></div>
+            </dl>
+          </article>
+
+          <article class="project">
+            <header class="project-head">
+              <h3>ForenSync</h3>
+              <p class="status">Sürüm 2.1.0</p>
+            </header>
+            <p class="project-lead">
+              İzinli uzak sistemlerden disk ve bellek verisi toplayan, verinin bütünlüğünü denetleyen ve inceleme
+              raporunu hazırlayan masaüstü uygulaması.
+            </p>
+            <ol class="flow" aria-label="ForenSync nasıl çalışıyor">
+              <li><b>Bağlan</b> SSH ile uzak sistem</li>
+              <li><b>Topla</b> Disk, bellek, dosya</li>
+              <li><b>Denetle</b> SHA‑256 ve dijital imza</li>
+              <li><b>Raporla</b> PDF, HTML, JSON</li>
+            </ol>
+            <ul class="features">
+              <li>Linux, macOS ve Windows hedefleri</li>
+              <li>Uzantısı değiştirilmiş dosyaları tespit etme</li>
+              <li>Kaynak diskte salt okunur çalışma düzeni</li>
+              <li>İşlem ve zaman kayıtlarıyla izlenebilir inceleme</li>
+            </ul>
             <dl>
               <div><dt>Alan</dt><dd>Adli bilişim</dd></div>
               <div><dt>Çalışma</dt><dd>Ekip projesi</dd></div>
               <div><dt>Teknoloji</dt><dd>Python, PyQt6</dd></div>
             </dl>
-            <a class="more" href="https://github.com/hakankrgz/FORENSYNC" target="_blank" rel="noopener noreferrer" aria-label="ForenSync projesini GitHub’da incele">GitHub’da incele</a>
-          </article>
-          <article class="project">
-            <h3>IMAJER</h3>
-            <p>
-              Linux ve Windows sistemlerinden alınan disk ve bellek verisini parça parça doğrulayan, imzalı kayıt
-              ve rapor üreten araç. Geliştirmesi sürüyor.
+            <p class="project-links">
+              <a class="more" href="https://github.com/hakankrgz/FORENSYNC" target="_blank" rel="noopener noreferrer" aria-label="ForenSync projesini GitHub’da incele">GitHub’da incele</a>
             </p>
-            <dl>
-              <div><dt>Alan</dt><dd>Adli bilişim</dd></div>
-              <div><dt>Çalışma</dt><dd>Bireysel proje</dd></div>
-              <div><dt>Teknoloji</dt><dd>Go</dd></div>
-            </dl>
-            <a class="more" href="https://github.com/hakankrgz/imajer" target="_blank" rel="noopener noreferrer" aria-label="IMAJER projesini GitHub’da incele">GitHub’da incele</a>
           </article>
         </div>
       </section>
