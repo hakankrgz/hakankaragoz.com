@@ -143,6 +143,7 @@ h3 { font-size: 1.22rem; font-weight: 700; line-height: 1.35; }
 .project h3 { font-size: 1.75rem; letter-spacing: -0.015em; }
 .status { color: var(--rust); font-size: 0.97rem; font-weight: 600; }
 .project-lead { max-width: 40em; margin-top: 12px; color: var(--muted); }
+.project-shot { display: block; width: 100%; height: auto; margin-top: 28px; border: 1px solid var(--line); border-radius: 8px; }
 
 .flow {
   display: grid;
